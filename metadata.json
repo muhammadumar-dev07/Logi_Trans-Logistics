@@ -1,0 +1,6 @@
+{
+  "name": "LogiTrans Logistics",
+  "description": "A professional and modern website for a premium transport and logistics company, featuring shipment tracking, dynamic bookings, fleet browser, and comprehensive service details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
