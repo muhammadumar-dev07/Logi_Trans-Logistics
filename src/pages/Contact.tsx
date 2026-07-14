@@ -123,30 +123,33 @@ export const Contact: React.FC = () => {
                 <LucideIcon name="Navigation" size={16} className="text-blue-600 mr-2" />
                 Seattle Marine Terminal Map
               </h4>
-              <div className="relative h-48 rounded-xl bg-slate-100/50 overflow-hidden border border-white/50 flex flex-col items-center justify-center text-center p-6 space-y-3 shadow-inner">
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Terminal+46,+Port+of+Seattle,+WA"
+                target="_blank"
+                rel="noreferrer"
+                className="block relative h-48 rounded-xl bg-slate-100/50 overflow-hidden border border-white/50 flex flex-col items-center justify-center text-center p-6 space-y-3 shadow-inner hover:border-blue-300 hover:shadow-md transition-all duration-300 group/map"
+              >
                 {/* Decorative map graphics grid */}
-                <div className="absolute inset-0 opacity-15 bg-[radial-gradient(#3b82f6_1px,transparent_1px)] [background-size:16px_16px]" />
-                <div className="absolute inset-0 opacity-10 bg-[linear-gradient(to_right,#808080_1px,transparent_1px),linear-gradient(to_bottom,#808080_1px,transparent_1px)] bg-[size:24px_24px]" />
+                <div className="absolute inset-0 opacity-15 bg-[radial-gradient(#3b82f6_1px,transparent_1px)] [background-size:16px_16px] group-hover/map:scale-105 transition-transform duration-500" />
+                <div className="absolute inset-0 opacity-10 bg-[linear-gradient(to_right,#808080_1px,transparent_1px),linear-gradient(to_bottom,#808080_1px,transparent_1px)] bg-[size:24px_24px] group-hover/map:scale-105 transition-transform duration-500" />
                 
-                <div className="h-12 w-12 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center relative z-10 shadow-sm">
+                {/* Hover overlay hint */}
+                <div className="absolute inset-0 bg-blue-600/5 opacity-0 group-hover/map:opacity-100 transition-opacity duration-300 z-5" />
+
+                <div className="h-12 w-12 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center relative z-10 shadow-sm group-hover/map:scale-110 transition-transform duration-300">
                   <LucideIcon name="MapPin" size={24} className="animate-bounce" />
                 </div>
                 
                 <div className="relative z-10 space-y-1">
-                  <span className="block font-bold text-slate-800 text-xs">Terminal 4C, Port of Seattle</span>
-                  <p className="text-[10px] text-slate-500">Latitude: 47.6062° N | Longitude: -122.3321° W</p>
+                  <span className="block font-bold text-slate-800 text-xs">Terminal 46, Port of Seattle</span>
+                  <p className="text-[10px] text-slate-500">Latitude: 47.5937° N | Longitude: -122.3400° W</p>
                 </div>
                 
-                <a
-                  href="https://maps.google.com"
-                  target="_blank"
-                  rel="noreferrer"
-                  className="relative z-10 inline-flex items-center text-xs font-bold text-blue-600 hover:text-blue-700 hover:underline"
-                >
-                  Open in External Maps
+                <span className="relative z-10 inline-flex items-center text-xs font-bold text-blue-600 group-hover/map:text-blue-700 group-hover/map:underline">
+                  Open in Google Maps
                   <LucideIcon name="ExternalLink" size={12} className="ml-1" />
-                </a>
-              </div>
+                </span>
+              </a>
             </div>
           </div>
 

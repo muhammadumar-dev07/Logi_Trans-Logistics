@@ -41,8 +41,8 @@ export const Navbar: React.FC = () => {
     <header
       className={`fixed top-0 left-0 right-0 z-40 transition-all duration-300 ${
         scrolled
-          ? 'bg-white/60 backdrop-blur-lg border-b border-white/50 shadow-md py-3'
-          : 'bg-white/30 backdrop-blur-xs border-b border-white/20 py-4'
+          ? 'bg-white/90 backdrop-blur-xl border-b border-slate-200/55 shadow-md py-3'
+          : 'bg-white/80 backdrop-blur-md border-b border-white/45 shadow-sm py-4'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

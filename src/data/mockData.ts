@@ -1,6 +1,11 @@
 import { Service, FleetVehicle, ShipmentDetails, Testimonial, FAQItem } from '../types';
 
-export const HERO_IMAGE_URL = '/src/assets/images/hero_logistics_bg_1783191717872.jpg';
+import heroImage from '../assets/images/hero_logistics_bg_1783191717872.jpg';
+import semiTruck from '../assets/images/fleet_semi_truck_1783191734453.jpg';
+import deliveryVan from '../assets/images/fleet_delivery_van_1783191754974.jpg';
+import reeferTruck from '../assets/images/fleet_reefer_truck_1783191778195.jpg';
+
+export const HERO_IMAGE_URL = heroImage;
 
 export const SERVICES: Service[] = [
   {
@@ -91,7 +96,7 @@ export const FLEET: FleetVehicle[] = [
     capacity: '24 Tons',
     availability: 'Available',
     description: 'Our flagship heavy-duty semi-trailer designed for long-haul national freight transportation and bulk industrial shipping.',
-    imageUrl: '/src/assets/images/fleet_semi_truck_1783191734453.jpg',
+    imageUrl: semiTruck,
     specs: {
       payload: '24,000 kg',
       range: '1,200 km',
@@ -105,7 +110,7 @@ export const FLEET: FleetVehicle[] = [
     capacity: '2.5 Tons',
     availability: 'Available',
     description: 'Nimble and highly efficient cargo sprinter van optimized for final-mile city delivery, retail distribution, and urgent local shipments.',
-    imageUrl: '/src/assets/images/fleet_delivery_van_1783191754974.jpg',
+    imageUrl: deliveryVan,
     specs: {
       payload: '2,500 kg',
       range: '450 km',
@@ -119,7 +124,7 @@ export const FLEET: FleetVehicle[] = [
     capacity: '15 Tons',
     availability: 'In Transit',
     description: 'Advanced temperature-controlled vehicle ideal for food supply chains, pharmaceuticals, chemicals, and other highly sensitive cold-chain cargo.',
-    imageUrl: '/src/assets/images/fleet_reefer_truck_1783191778195.jpg',
+    imageUrl: reeferTruck,
     specs: {
       payload: '15,000 kg',
       range: '850 km',
